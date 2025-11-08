@@ -1,7 +1,7 @@
 {
   "name": "gell-future",
   "type": "module",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "gell \"future\" features",
   "main": "future.js",
   "exports": {
