@@ -1,0 +1,23 @@
+{
+  "name": "gell-future",
+  "type": "module",
+  "version": "0.0.1",
+  "description": "gell \"future\" features",
+  "main": "future.js",
+  "exports": {
+    ".": "./future.js",
+    "./util": "./util.js",
+    "./ut": "./ut.js"
+  },
+  "scripts": {
+    "test": "mocha --recursive"
+  },
+  "keywords": [
+    "gell"
+  ],
+  "author": "Daniel Gay",
+  "license": "ISC",
+  "dependencies": {
+    "gell-state": "^1.0.0"
+  }
+}
